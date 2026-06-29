@@ -1,0 +1,4 @@
+interface:
+  display_name: "男频章节写作"
+  short_description: "按章纲、现有正文与相邻章节边界起草或重写男频章节"
+  default_prompt: "Use $male-webnovel-chapter-writer to draft the target chapter while preserving canon, style, and the next-chapter boundary."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "男频连续性设定"
+  short_description: "审计长篇男频的设定、知识状态、伏笔与章节边界"
+  default_prompt: "Use $male-webnovel-continuity-bible to audit canon, character knowledge, foreshadowing, and chapter-boundary leakage."
